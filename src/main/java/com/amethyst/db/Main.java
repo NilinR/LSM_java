@@ -1,8 +1,8 @@
 package com.amethyst.db;
 
+import java.io.File;
 import java.io.IOException;
 import java.util.Scanner;
-import java.io.File;
 
 /**
  * Interactive CLI for the LSM Tree Database
@@ -12,10 +12,10 @@ public class Main {
     private static final int MEMTABLE_MAX_SIZE = 5; // Small size for easy testing
     
     public static void main(String[] args) {
-        System.out.println("╔════════════════════════════════════════════╗");
-        System.out.println("║   Amethyst DB - LSM Tree Database          ║");
-        System.out.println("║   Log-Structured Merge Tree Implementation ║");
-        System.out.println("╚════════════════════════════════════════════╝");
+        System.out.println("+============================================+");
+        System.out.println("|   Amethyst DB - LSM Tree Database          |");
+        System.out.println("|   Log-Structured Merge Tree Implementation |");
+        System.out.println("+============================================+");
         System.out.println();
         
         try {
