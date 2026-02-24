@@ -1,0 +1,18 @@
+# Compiled output
+out/
+*.class
+
+# Data directory (contains SSTables)
+data/
+
+# IDE specific files
+.idea/
+.vscode/
+*.iml
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
